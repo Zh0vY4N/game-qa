@@ -1,0 +1,21 @@
+llm:
+  provider: ollama
+  ollama:
+    model: qwen2.5:3b
+    base_url: http://localhost:11434
+  openai:
+    api_key: ""
+    model: gpt-4o-mini
+  deepseek:
+    api_key: ""
+    model: deepseek-chat
+    base_url: https://api.deepseek.com/v1
+
+embedding:
+  type: ollama
+  model: qwen2.5:3b
+
+retrieval:
+  top_k: 5
+  chunk_size: 500
+  chunk_overlap: 50
